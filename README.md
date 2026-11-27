@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/vipulmesh/Java_DSA/tree/master/0020-valid-parentheses) |
+| [0155-min-stack](https://github.com/vipulmesh/Java_DSA/tree/master/0155-min-stack) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/vipulmesh/Java_DSA/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 ## Array
 |  |
@@ -123,4 +124,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/vipulmesh/Java_DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [1189-maximum-number-of-balloons](https://github.com/vipulmesh/Java_DSA/tree/master/1189-maximum-number-of-balloons) |
+## Design
+|  |
+| ------- |
+| [0155-min-stack](https://github.com/vipulmesh/Java_DSA/tree/master/0155-min-stack) |
 <!---LeetCode Topics End-->
