@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/vipulmesh/Java_DSA/tree/master/0020-valid-parentheses) |
 | [0155-min-stack](https://github.com/vipulmesh/Java_DSA/tree/master/0155-min-stack) |
+| [0739-daily-temperatures](https://github.com/vipulmesh/Java_DSA/tree/master/0739-daily-temperatures) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/vipulmesh/Java_DSA/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 ## Array
 |  |
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/vipulmesh/Java_DSA/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/vipulmesh/Java_DSA/tree/master/0283-move-zeroes) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/vipulmesh/Java_DSA/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0739-daily-temperatures](https://github.com/vipulmesh/Java_DSA/tree/master/0739-daily-temperatures) |
 | [1480-running-sum-of-1d-array](https://github.com/vipulmesh/Java_DSA/tree/master/1480-running-sum-of-1d-array) |
 | [2540-minimum-common-value](https://github.com/vipulmesh/Java_DSA/tree/master/2540-minimum-common-value) |
 ## String
@@ -128,4 +130,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/vipulmesh/Java_DSA/tree/master/0155-min-stack) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/vipulmesh/Java_DSA/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
