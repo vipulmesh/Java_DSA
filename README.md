@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/vipulmesh/Java_DSA/tree/master/0217-contains-duplicate) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/vipulmesh/Java_DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/vipulmesh/Java_DSA/tree/master/0387-first-unique-character-in-a-string) |
+| [0496-next-greater-element-i](https://github.com/vipulmesh/Java_DSA/tree/master/0496-next-greater-element-i) |
 | [1189-maximum-number-of-balloons](https://github.com/vipulmesh/Java_DSA/tree/master/1189-maximum-number-of-balloons) |
 | [2540-minimum-common-value](https://github.com/vipulmesh/Java_DSA/tree/master/2540-minimum-common-value) |
 ## Math
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/vipulmesh/Java_DSA/tree/master/0020-valid-parentheses) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/vipulmesh/Java_DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/vipulmesh/Java_DSA/tree/master/0155-min-stack) |
+| [0496-next-greater-element-i](https://github.com/vipulmesh/Java_DSA/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/vipulmesh/Java_DSA/tree/master/0739-daily-temperatures) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/vipulmesh/Java_DSA/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 ## Array
@@ -91,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/vipulmesh/Java_DSA/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/vipulmesh/Java_DSA/tree/master/0283-move-zeroes) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/vipulmesh/Java_DSA/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0496-next-greater-element-i](https://github.com/vipulmesh/Java_DSA/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/vipulmesh/Java_DSA/tree/master/0739-daily-temperatures) |
 | [1480-running-sum-of-1d-array](https://github.com/vipulmesh/Java_DSA/tree/master/1480-running-sum-of-1d-array) |
 | [2540-minimum-common-value](https://github.com/vipulmesh/Java_DSA/tree/master/2540-minimum-common-value) |
@@ -136,5 +139,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0496-next-greater-element-i](https://github.com/vipulmesh/Java_DSA/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/vipulmesh/Java_DSA/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
