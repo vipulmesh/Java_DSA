@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/vipulmesh/Java_DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/vipulmesh/Java_DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/vipulmesh/Java_DSA/tree/master/0027-remove-element) |
+| [0042-trapping-rain-water](https://github.com/vipulmesh/Java_DSA/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/vipulmesh/Java_DSA/tree/master/0061-rotate-list) |
 | [0086-partition-list](https://github.com/vipulmesh/Java_DSA/tree/master/0086-partition-list) |
 | [0088-merge-sorted-array](https://github.com/vipulmesh/Java_DSA/tree/master/0088-merge-sorted-array) |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/vipulmesh/Java_DSA/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/vipulmesh/Java_DSA/tree/master/0042-trapping-rain-water) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/vipulmesh/Java_DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/vipulmesh/Java_DSA/tree/master/0155-min-stack) |
 | [0496-next-greater-element-i](https://github.com/vipulmesh/Java_DSA/tree/master/0496-next-greater-element-i) |
@@ -88,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/vipulmesh/Java_DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/vipulmesh/Java_DSA/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/vipulmesh/Java_DSA/tree/master/0035-search-insert-position) |
+| [0042-trapping-rain-water](https://github.com/vipulmesh/Java_DSA/tree/master/0042-trapping-rain-water) |
 | [0088-merge-sorted-array](https://github.com/vipulmesh/Java_DSA/tree/master/0088-merge-sorted-array) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/vipulmesh/Java_DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0217-contains-duplicate](https://github.com/vipulmesh/Java_DSA/tree/master/0217-contains-duplicate) |
@@ -139,6 +142,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/vipulmesh/Java_DSA/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/vipulmesh/Java_DSA/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/vipulmesh/Java_DSA/tree/master/0739-daily-temperatures) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/vipulmesh/Java_DSA/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
