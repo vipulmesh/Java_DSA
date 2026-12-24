@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0328-odd-even-linked-list](https://github.com/vipulmesh/Java_DSA/tree/master/0328-odd-even-linked-list) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/vipulmesh/Java_DSA/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0725-split-linked-list-in-parts](https://github.com/vipulmesh/Java_DSA/tree/master/0725-split-linked-list-in-parts) |
+| [1472-design-browser-history](https://github.com/vipulmesh/Java_DSA/tree/master/1472-design-browser-history) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/vipulmesh/Java_DSA/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/vipulmesh/Java_DSA/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/vipulmesh/Java_DSA/tree/master/2181-merge-nodes-in-between-zeros) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/vipulmesh/Java_DSA/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+| [1472-design-browser-history](https://github.com/vipulmesh/Java_DSA/tree/master/1472-design-browser-history) |
 ## Stack
 |  |
 | ------- |
@@ -84,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/vipulmesh/Java_DSA/tree/master/0155-min-stack) |
 | [0496-next-greater-element-i](https://github.com/vipulmesh/Java_DSA/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/vipulmesh/Java_DSA/tree/master/0739-daily-temperatures) |
+| [1472-design-browser-history](https://github.com/vipulmesh/Java_DSA/tree/master/1472-design-browser-history) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/vipulmesh/Java_DSA/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 ## Array
 |  |
@@ -102,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/vipulmesh/Java_DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0496-next-greater-element-i](https://github.com/vipulmesh/Java_DSA/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/vipulmesh/Java_DSA/tree/master/0739-daily-temperatures) |
+| [1472-design-browser-history](https://github.com/vipulmesh/Java_DSA/tree/master/1472-design-browser-history) |
 | [1480-running-sum-of-1d-array](https://github.com/vipulmesh/Java_DSA/tree/master/1480-running-sum-of-1d-array) |
 | [2540-minimum-common-value](https://github.com/vipulmesh/Java_DSA/tree/master/2540-minimum-common-value) |
 ## String
@@ -143,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/vipulmesh/Java_DSA/tree/master/0155-min-stack) |
+| [1472-design-browser-history](https://github.com/vipulmesh/Java_DSA/tree/master/1472-design-browser-history) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -164,4 +169,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0085-maximal-rectangle](https://github.com/vipulmesh/Java_DSA/tree/master/0085-maximal-rectangle) |
+## Data Stream
+|  |
+| ------- |
+| [1472-design-browser-history](https://github.com/vipulmesh/Java_DSA/tree/master/1472-design-browser-history) |
 <!---LeetCode Topics End-->
