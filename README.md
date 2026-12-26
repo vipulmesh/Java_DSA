@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/vipulmesh/Java_DSA/tree/master/0496-next-greater-element-i) |
 | [0735-asteroid-collision](https://github.com/vipulmesh/Java_DSA/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/vipulmesh/Java_DSA/tree/master/0739-daily-temperatures) |
+| [1003-check-if-word-is-valid-after-substitutions](https://github.com/vipulmesh/Java_DSA/tree/master/1003-check-if-word-is-valid-after-substitutions) |
 | [1472-design-browser-history](https://github.com/vipulmesh/Java_DSA/tree/master/1472-design-browser-history) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/vipulmesh/Java_DSA/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 ## Array
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/vipulmesh/Java_DSA/tree/master/0020-valid-parentheses) |
 | [0387-first-unique-character-in-a-string](https://github.com/vipulmesh/Java_DSA/tree/master/0387-first-unique-character-in-a-string) |
+| [1003-check-if-word-is-valid-after-substitutions](https://github.com/vipulmesh/Java_DSA/tree/master/1003-check-if-word-is-valid-after-substitutions) |
 | [1189-maximum-number-of-balloons](https://github.com/vipulmesh/Java_DSA/tree/master/1189-maximum-number-of-balloons) |
 ## Bracket Sequences
 |  |
