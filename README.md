@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0735-asteroid-collision](https://github.com/vipulmesh/Java_DSA/tree/master/0735-asteroid-collision) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/vipulmesh/Java_DSA/tree/master/2181-merge-nodes-in-between-zeros) |
 ## Hash Table
 |  |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/vipulmesh/Java_DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/vipulmesh/Java_DSA/tree/master/0155-min-stack) |
 | [0496-next-greater-element-i](https://github.com/vipulmesh/Java_DSA/tree/master/0496-next-greater-element-i) |
+| [0735-asteroid-collision](https://github.com/vipulmesh/Java_DSA/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/vipulmesh/Java_DSA/tree/master/0739-daily-temperatures) |
 | [1472-design-browser-history](https://github.com/vipulmesh/Java_DSA/tree/master/1472-design-browser-history) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/vipulmesh/Java_DSA/tree/master/2816-double-a-number-represented-as-a-linked-list) |
@@ -104,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/vipulmesh/Java_DSA/tree/master/0283-move-zeroes) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/vipulmesh/Java_DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0496-next-greater-element-i](https://github.com/vipulmesh/Java_DSA/tree/master/0496-next-greater-element-i) |
+| [0735-asteroid-collision](https://github.com/vipulmesh/Java_DSA/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/vipulmesh/Java_DSA/tree/master/0739-daily-temperatures) |
 | [1472-design-browser-history](https://github.com/vipulmesh/Java_DSA/tree/master/1472-design-browser-history) |
 | [1480-running-sum-of-1d-array](https://github.com/vipulmesh/Java_DSA/tree/master/1480-running-sum-of-1d-array) |
