@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/vipulmesh/Java_DSA/tree/master/0085-maximal-rectangle) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/vipulmesh/Java_DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/vipulmesh/Java_DSA/tree/master/0155-min-stack) |
+| [0232-implement-queue-using-stacks](https://github.com/vipulmesh/Java_DSA/tree/master/0232-implement-queue-using-stacks) |
 | [0496-next-greater-element-i](https://github.com/vipulmesh/Java_DSA/tree/master/0496-next-greater-element-i) |
 | [0735-asteroid-collision](https://github.com/vipulmesh/Java_DSA/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/vipulmesh/Java_DSA/tree/master/0739-daily-temperatures) |
@@ -147,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Queue
 |  |
 | ------- |
+| [0232-implement-queue-using-stacks](https://github.com/vipulmesh/Java_DSA/tree/master/0232-implement-queue-using-stacks) |
 | [0387-first-unique-character-in-a-string](https://github.com/vipulmesh/Java_DSA/tree/master/0387-first-unique-character-in-a-string) |
 ## Counting
 |  |
@@ -157,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/vipulmesh/Java_DSA/tree/master/0155-min-stack) |
+| [0232-implement-queue-using-stacks](https://github.com/vipulmesh/Java_DSA/tree/master/0232-implement-queue-using-stacks) |
 | [1472-design-browser-history](https://github.com/vipulmesh/Java_DSA/tree/master/1472-design-browser-history) |
 ## Monotonic Stack
 |  |
