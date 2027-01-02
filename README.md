@@ -150,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/vipulmesh/Java_DSA/tree/master/0232-implement-queue-using-stacks) |
 | [0387-first-unique-character-in-a-string](https://github.com/vipulmesh/Java_DSA/tree/master/0387-first-unique-character-in-a-string) |
+| [0933-number-of-recent-calls](https://github.com/vipulmesh/Java_DSA/tree/master/0933-number-of-recent-calls) |
 ## Counting
 |  |
 | ------- |
@@ -160,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0155-min-stack](https://github.com/vipulmesh/Java_DSA/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/vipulmesh/Java_DSA/tree/master/0232-implement-queue-using-stacks) |
+| [0933-number-of-recent-calls](https://github.com/vipulmesh/Java_DSA/tree/master/0933-number-of-recent-calls) |
 | [1472-design-browser-history](https://github.com/vipulmesh/Java_DSA/tree/master/1472-design-browser-history) |
 ## Monotonic Stack
 |  |
@@ -185,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Data Stream
 |  |
 | ------- |
+| [0933-number-of-recent-calls](https://github.com/vipulmesh/Java_DSA/tree/master/0933-number-of-recent-calls) |
 | [1472-design-browser-history](https://github.com/vipulmesh/Java_DSA/tree/master/1472-design-browser-history) |
 ## Greedy
 |  |
